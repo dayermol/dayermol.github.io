@@ -1,15 +1,21 @@
 ---
-title: "Hi! This is a title."
+title: "Hi! My name is Dasha Yermol"
 about:
-    template: solana
-    image: images/yourphoto.png
+    template: trestles
+    image: images/dasha2.png
     links:
-        - icon: mastodon
-          href: https://your.mastodon.here
         - icon: github
-          href: https://your.github.here
+          href: https://github.com/dayermol
         - icon: linkedin
-          href: https://your.linkedin.here
+          href: https://your.linkedin.here](https://www.linkedin.com/in/dasha-yermol-b6a3aa1a0/
 ---
 
-Just write markdown here! This is your home page, it's where folks will land when they go to the main website address. Anything that is valid [Quarto Markdown](https://quarto.org/docs/authoring/markdown-basics.html) can go here!
+I am a 4th year PhD student at the University of Kansas in the [Brain, Behavior, and Quantitative Science program](https://psychology.ku.edu/bbq) in the [Department of Psychology](https://psychology.ku.edu/). I am co-mentored by Dr. Jeff Girard in the [Affective Communication & Computing lab](https://affcom.ku.edu/) and Dr. Katie Hoemann in the [Emotions in Context lab](https://emotionsincontextlab.com/).
+
+I study how `facial expressions` and other nonverbal signals are communicated and interpreted, as well as how these signals become coordinated in a dyad's interaction over time (i.e., `affective nonverbal synchrony`). Additionally, I am further developing the `statistical methods` that appropriately capture the nested, dynamic, and interdependent nature of `affective data`.
+
+I have experience with: 
+
+1. using a variety of study designs for academic and user research (lab experiments, field experiments, online surveys, naturalistic observation, interviews)
+1. analysis of nonverbal behavior from video
+1. a broad range of statistical analysis types (correlations, t-tests/ANOVA, regression, multilevel modeling/HLM, factor analysis, machine learning)
