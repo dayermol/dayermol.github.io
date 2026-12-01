@@ -16,7 +16,9 @@ website:
         text: CV
       - href: resume.pdf
         text: Resume
-      - href: posts/posts.qmd
+      - href: posts/posts.xml
+      #href: posts/posts.qmd
+      #href: posts.xml
         text: Posts
 
 

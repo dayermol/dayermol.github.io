@@ -1,5 +1,30 @@
 ---
-title: "research"
-author: "DAY"
+title: "Research Areas"
 ---
+
+## `Overview`
+My research examines how people interpret emotion in facial expressions and how their nonverbal behaviors become coordinated during social interaction. I am particularly interested in how these processes vary across people, relationships, and contexts. My work connects questions about emotion and interpersonal behavior with statistical methods that account for the complexity of affective data.
+
+## `Perception of Facial Expression`
+What shapes the interpretation of facial emotion?
+
+My master's thesis explored how multiple factors influence the perception of facial emotion. These components include the perceiver of the face, the person making an expression (target), and the face itself (stimulus). 
+
+![Different components of the facial emotion perception process](/images/marshmallow_guys.png)
+
+## `Nonverbal Synchrony`
+
+How do people's facial expressions and other nonverbal behaviors become coordinated over time? I study nonverbal synchrony, or the temporal coordination between interaction partners' behaviors. 
+
+In one study, I looked at patient-therapist facial synchrony and its association with the working alliance, or the collaborative relationship between a patient and therapist. This work combined automated measures of facial movement with time-series analysis (windowed cross correlation) and multilevel modeling to study coordination across multiple therapy sessions.
+
+Currently, I am working on a scoping literature regview of nonverbal synchrony that examines how nonverbal synchrony varies across adult relationships and interaction contexts. I am especially interested in how relationship type and context may shape associations between synchrony and outcomes such as closeness, rapport, relationship satisfaction, and joint performance. This work also considers how findings vary based on the synchrony modality, the tasks that participants were asked to complete,..
+
+
+## `Affective Data`
+
+How can we make our statistical models match the questions we ask about emotion? My methodological work focuses on data involving repeated observations, shared stimuli, and interdependent behavior. I am interested in using these features to understand variation across people and contexts.
+
+In my master's thesis, I developed a tutorial on cross-classified random effects modeling in R. Using ordinal mixed models, I demonstrated how to separate variability associated with perceivers, the people shown in facial stimuli (targets), and specific facial displays (stimuli). The tutorial covers variance partitioning, adding predictors, and interactions. Making these methods understandable and usable is an important part of my research.
+
 
