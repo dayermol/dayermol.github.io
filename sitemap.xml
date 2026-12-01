@@ -2,14 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dayermol.github.io/index.html</loc>
-    <lastmod>2026-12-01T17:39:20.999Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dayermol.github.io/posts/device_validation_post.html</loc>
-    <lastmod>2026-12-01T17:39:21.000Z</lastmod>
+    <lastmod>2026-12-01T17:57:25.636Z</lastmod>
   </url>
   <url>
     <loc>https://dayermol.github.io/cv.html</loc>
-    <lastmod>2026-12-01T17:39:20.998Z</lastmod>
+    <lastmod>2026-12-01T17:57:25.635Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dayermol.github.io/posts/device_validation_post.html</loc>
+    <lastmod>2026-12-01T17:57:25.637Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dayermol.github.io/posts/posts.html</loc>
+    <lastmod>2026-12-01T17:57:25.637Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dayermol.github.io/research.html</loc>
+    <lastmod>2026-12-01T17:57:25.640Z</lastmod>
   </url>
 </urlset>

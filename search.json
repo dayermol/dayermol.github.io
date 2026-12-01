@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Hi! My name is Dasha Yermol",
+    "title": "Dasha A. Yermol",
     "section": "",
     "text": "I am a 4th year PhD student at the University of Kansas in the Brain, Behavior, and Quantitative Science program in the Department of Psychology. I am co-mentored by Dr. Jeff Girard in the Affective Communication & Computing lab and Dr. Katie Hoemann in the Emotions in Context lab.\nI study how facial expressions and other nonverbal signals are communicated and interpreted, as well as how these signals become coordinated in a dyad’s interaction over time (i.e., affective nonverbal synchrony). Additionally, I am further developing the statistical methods that appropriately capture the nested, dynamic, and interdependent nature of affective data.\nI have experience with:\n\nusing a variety of study designs for academic and user research (lab experiments, field experiments, online surveys, naturalistic observation, interviews)\nanalysis of nonverbal behavior from video\na broad range of statistical analysis types (correlations, t-tests/ANOVA, regression, multilevel modeling/HLM, factor analysis, machine learning)"
   },
@@ -12,5 +12,12 @@
     "title": "Device Validation",
     "section": "",
     "text": "Just write more markdown here!\n\n\n\nHere’s the photo of the watch cartoon."
+  },
+  {
+    "objectID": "posts/posts.html",
+    "href": "posts/posts.html",
+    "title": "Posts",
+    "section": "",
+    "text": "No matching items"
   }
 ]
