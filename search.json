@@ -7,17 +7,59 @@
     "text": "I am a 4th year PhD student at the University of Kansas in the Brain, Behavior, and Quantitative Science program in the Department of Psychology. I am co-mentored by Dr. Jeff Girard in the Affective Communication & Computing lab and Dr. Katie Hoemann in the Emotions in Context lab.\nI study how facial expressions and other nonverbal signals are communicated and interpreted, as well as how these signals become coordinated in a dyad’s interaction over time (i.e., affective nonverbal synchrony). Additionally, I am further developing the statistical methods that appropriately capture the nested, dynamic, and interdependent nature of affective data.\nI have experience with:\n\nusing a variety of study designs for academic and user research (lab experiments, field experiments, online surveys, naturalistic observation, interviews)\nanalysis of nonverbal behavior from video\na broad range of statistical analysis types (correlations, t-tests/ANOVA, regression, multilevel modeling/HLM, factor analysis, machine learning)"
   },
   {
+    "objectID": "posts/posts/device_validation_post.html",
+    "href": "posts/posts/device_validation_post.html",
+    "title": "Device Validation",
+    "section": "",
+    "text": "Here’s the photo of the watch cartoon."
+  },
+  {
     "objectID": "posts/device_validation_post.html",
     "href": "posts/device_validation_post.html",
     "title": "Device Validation",
     "section": "",
-    "text": "Just write more markdown here!\n\n\n\nHere’s the photo of the watch cartoon."
+    "text": "Here’s the photo of the watch cartoon."
   },
   {
     "objectID": "posts/posts.html",
     "href": "posts/posts.html",
     "title": "Posts",
     "section": "",
-    "text": "No matching items"
+    "text": "Device Validation\n\n\n\n\n\n\nphysiology\n\n\n\nValidating Heart Rate Measures\n\n\n\n\n\nNov 1, 2026\n\n\nDasha Yermol\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research Areas",
+    "section": "",
+    "text": "My research examines how people interpret emotion in facial expressions and how their nonverbal behaviors become coordinated during social interaction. I am particularly interested in how these processes vary across people, relationships, and contexts. My work connects questions about emotion and interpersonal behavior with statistical methods that account for the complexity of affective data."
+  },
+  {
+    "objectID": "research.html#overview",
+    "href": "research.html#overview",
+    "title": "Research Areas",
+    "section": "",
+    "text": "My research examines how people interpret emotion in facial expressions and how their nonverbal behaviors become coordinated during social interaction. I am particularly interested in how these processes vary across people, relationships, and contexts. My work connects questions about emotion and interpersonal behavior with statistical methods that account for the complexity of affective data."
+  },
+  {
+    "objectID": "research.html#perception-of-facial-expression",
+    "href": "research.html#perception-of-facial-expression",
+    "title": "Research Areas",
+    "section": "Perception of Facial Expression",
+    "text": "Perception of Facial Expression\nWhat shapes the interpretation of facial emotion?\nMy master’s thesis explored how multiple factors influence the perception of facial emotion. These components include the perceiver of the face, the person making an expression (target), and the face itself (stimulus).\n\n\n\nDifferent components of the facial emotion perception process"
+  },
+  {
+    "objectID": "research.html#nonverbal-synchrony",
+    "href": "research.html#nonverbal-synchrony",
+    "title": "Research Areas",
+    "section": "Nonverbal Synchrony",
+    "text": "Nonverbal Synchrony\nHow do people’s facial expressions and other nonverbal behaviors become coordinated over time? I study nonverbal synchrony, or the temporal coordination between interaction partners’ behaviors.\nIn one study, I looked at patient-therapist facial synchrony and its association with the working alliance, or the collaborative relationship between a patient and therapist. This work combined automated measures of facial movement with time-series analysis (windowed cross correlation) and multilevel modeling to study coordination across multiple therapy sessions.\nCurrently, I am working on a scoping literature regview of nonverbal synchrony that examines how nonverbal synchrony varies across adult relationships and interaction contexts. I am especially interested in how relationship type and context may shape associations between synchrony and outcomes such as closeness, rapport, relationship satisfaction, and joint performance. This work also considers how findings vary based on the synchrony modality, the tasks that participants were asked to complete,.."
+  },
+  {
+    "objectID": "research.html#affective-data",
+    "href": "research.html#affective-data",
+    "title": "Research Areas",
+    "section": "Affective Data",
+    "text": "Affective Data\nHow can we make our statistical models match the questions we ask about emotion? My methodological work focuses on data involving repeated observations, shared stimuli, and interdependent behavior. I am interested in using these features to understand variation across people and contexts.\nIn my master’s thesis, I developed a tutorial on cross-classified random effects modeling in R. Using ordinal mixed models, I demonstrated how to separate variability associated with perceivers, the people shown in facial stimuli (targets), and specific facial displays (stimuli). The tutorial covers variance partitioning, adding predictors, and interactions. Making these methods understandable and usable is an important part of my research."
   }
 ]

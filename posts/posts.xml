@@ -10,6 +10,31 @@
 <atom:link href="https://dayermol.github.io/posts/posts.xml" rel="self" type="application/rss+xml"/>
 <description>PhD Student at the University of Kansas</description>
 <generator>quarto-1.5.57</generator>
-<lastBuildDate>Tue, 01 Dec 2026 17:57:47 GMT</lastBuildDate>
+<lastBuildDate>Sun, 01 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Device Validation</title>
+  <dc:creator>Dasha Yermol</dc:creator>
+  <link>https://dayermol.github.io/posts/posts/device_validation_post.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="watch_cartoon.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Here’s the photo of the watch cartoon."><img src="https://dayermol.github.io/posts/posts/watch_cartoon.jpg" class="img-fluid figure-img" alt="Here’s the photo of the watch cartoon."></a></p>
+<figcaption>Here’s the photo of the watch cartoon.</figcaption>
+</figure>
+</div>
+
+
+
+ ]]></description>
+  <category>physiology</category>
+  <guid>https://dayermol.github.io/posts/posts/device_validation_post.html</guid>
+  <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://dayermol.github.io/posts/posts/watch_cartoon.jpg" medium="image" type="image/jpeg"/>
+</item>
 </channel>
 </rss>
