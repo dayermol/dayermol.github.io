@@ -10,13 +10,15 @@ website:
     left:
       - href: index.md
         text: Home
+      - href: research.qmd
+        text: Research
       - href: cv.pdf
         text: CV
       - href: resume.pdf
         text: Resume
-    right:
-      - icon: rss
-        href: posts/device_validation_post
+      - href: posts.xml
+        text: Posts
+
 
 
 format:

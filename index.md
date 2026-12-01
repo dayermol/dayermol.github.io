@@ -1,5 +1,6 @@
 ---
-title: "Hi! My name is Dasha Yermol"
+title: "Dasha A. Yermol"
+subtitle: "PhD Student at the University of Kansas"
 about:
     template: trestles
     image: images/dasha2.png
