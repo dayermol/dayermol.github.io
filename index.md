@@ -7,7 +7,7 @@ about:
         - icon: github
           href: https://github.com/dayermol
         - icon: linkedin
-          href: https://your.linkedin.here](https://www.linkedin.com/in/dasha-yermol-b6a3aa1a0/
+          href: https://www.linkedin.com/in/dasha-yermol-b6a3aa1a0/
 ---
 
 I am a 4th year PhD student at the University of Kansas in the [Brain, Behavior, and Quantitative Science program](https://psychology.ku.edu/bbq) in the [Department of Psychology](https://psychology.ku.edu/). I am co-mentored by Dr. Jeff Girard in the [Affective Communication & Computing lab](https://affcom.ku.edu/) and Dr. Katie Hoemann in the [Emotions in Context lab](https://emotionsincontextlab.com/).
