@@ -3,19 +3,20 @@ project:
   output-dir: docs
 
 website:
-  title: "My Personal Website"
-  site-url: https://<your-github-username>.github.io
-  description: "My Personal Website's Description"
+  title: "Dasha Yermol"
+  site-url: https://dayermol.github.io
+  description: "PhD Student at the University of Kansas"
   navbar:
     left:
       - href: index.md
         text: Home
-      - href: cv.md
+      - href: cv.pdf
+        text: CV
+      - href: resume.pdf
         text: Resume
-      - posts.md
     right:
       - icon: rss
-        href: posts.xml
+        href: posts/device_validation_post
 
 
 format:

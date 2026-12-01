@@ -14,8 +14,8 @@ I am a 4th year PhD student at the University of Kansas in the [Brain, Behavior,
 
 I study how `facial expressions` and other nonverbal signals are communicated and interpreted, as well as how these signals become coordinated in a dyad's interaction over time (i.e., `affective nonverbal synchrony`). Additionally, I am further developing the `statistical methods` that appropriately capture the nested, dynamic, and interdependent nature of `affective data`.
 
-I have experience with: 
+I have experience with:
 
-1. using a variety of study designs for academic and user research (lab experiments, field experiments, online surveys, naturalistic observation, interviews)
-1. analysis of nonverbal behavior from video
-1. a broad range of statistical analysis types (correlations, t-tests/ANOVA, regression, multilevel modeling/HLM, factor analysis, machine learning)
+- using a variety of study designs for academic and user research (lab experiments, field experiments, online surveys, naturalistic observation, interviews)
+- analysis of nonverbal behavior from video
+- a broad range of statistical analysis types (correlations, t-tests/ANOVA, regression, multilevel modeling/HLM, factor analysis, machine learning)
